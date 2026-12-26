@@ -200,6 +200,7 @@
 <div id="tb"><button id="tMenu" title="Réglages, partitions">☰<small>Menu</small></button><button id="tRew" title="Retour au début">⏮<small>Début</small></button><button id="tPlay" class="big" title="Lecture / pause">▶<small>Lecture</small></button><label id="tSpdBox" title="Vitesse de lecture (¼× à 1×)"><input type="range" id="tSpdR" min="0.25" max="1" step="0.05" value="1" aria-label="Vitesse"><small id="tSpdV">×1</small></label></div>
 <footer>Pour M. Amine · Sébastien Gay · Octobre 2026 · <a href="MODE-D-EMPLOI.html" target="_blank" rel="noopener">Mode d'emploi</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.fr" target="_blank" rel="noopener">Licence CC BY-NC 4.0</a><br>Piano : <a href="https://github.com/sfzinstruments/SalamanderGrandPiano" target="_blank" rel="noopener">Salamander Grand Piano V3</a> par Alexander Holm (<a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a>)</footer>
 
+<script src="airmode.js?v=0"></script>
 <script>
 'use strict';
 const PARTITION_B64 = '__PARTITION_B64__';
@@ -1852,6 +1853,5 @@ requestAnimationFrame(ts => { lastTs = ts; frame(ts); });
 // accès pour les tests automatiques
 window.__app = { stats, get song() { return song; }, get pos() { return pos; }, get playing() { return playing; }, get speed() { return speed; } };
 </script>
-<script src="airmode.js?v=0"></script>
 </body>
 </html>
