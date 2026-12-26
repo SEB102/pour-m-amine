@@ -182,6 +182,7 @@
     <span id="info">—</span>
     <span class="legend" title="Orange = main droite, bleu = main gauche"><span class="sw" style="background:var(--L)"></span>M.G.
       <span class="sw" style="background:var(--R);margin-left:10px"></span>M.D.</span>
+    <button id="bAirPiano" title="Mode de jeu AirPiano : jouer devant la caméra, la partition attend le bon doigt" onclick="if (location.protocol === 'file:') alert('AirPiano utilise la caméra : double-cliquez sur « Lancer AirPiano.command » dans le dossier de l’application.'); else location.href = 'airpiano/index.html?' + (typeof view3dOn !== 'undefined' &amp;&amp; view3dOn ? '' : '2d&amp;') + 'retour';">AirPiano</button>
     <button id="fs" title="Afficher toute l'application en plein écran (Échap pour quitter)">⛶ Plein écran</button>
   </div>
   </div>
